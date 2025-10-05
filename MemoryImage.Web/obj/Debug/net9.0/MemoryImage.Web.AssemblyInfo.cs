@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MemoryImage.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef860be8f499a8c3767f297a906f273310715e21")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0e4155b66752f72621d1220c6366825820c3ddf")]
 [assembly: System.Reflection.AssemblyProductAttribute("MemoryImage.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MemoryImage.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

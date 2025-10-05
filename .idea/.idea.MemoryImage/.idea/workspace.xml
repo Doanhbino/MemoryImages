@@ -9,7 +9,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68e3dd4d-871f-4414-8064-b920d00e1807" name="Changes" comment="" />
+    <list default="true" id="68e3dd4d-871f-4414-8064-b920d00e1807" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.MemoryImage/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MemoryImage/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Business/obj/Debug/net9.0/MemoryImage.Business.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Business/obj/Debug/net9.0/MemoryImage.Business.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Business/obj/Debug/net9.0/MemoryImage.Business.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Business/obj/Debug/net9.0/MemoryImage.Business.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Data/obj/Debug/net9.0/MemoryImage.Data.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Data/obj/Debug/net9.0/MemoryImage.Data.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Data/obj/Debug/net9.0/MemoryImage.Data.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Data/obj/Debug/net9.0/MemoryImage.Data.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Models/obj/Debug/net9.0/MemoryImage.Models.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Models/obj/Debug/net9.0/MemoryImage.Models.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Models/obj/Debug/net9.0/MemoryImage.Models.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Models/obj/Debug/net9.0/MemoryImage.Models.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Web/obj/Debug/net9.0/MemoryImage.Web.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Web/obj/Debug/net9.0/MemoryImage.Web.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MemoryImage.Web/obj/Debug/net9.0/MemoryImage.Web.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MemoryImage.Web/obj/Debug/net9.0/MemoryImage.Web.AssemblyInfoInputs.cache" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -201,6 +211,9 @@
       <workItem from="1750511023963" duration="2189000" />
       <workItem from="1751469453048" duration="62000" />
       <workItem from="1751469559483" duration="1163000" />
+      <workItem from="1751502539723" duration="1317000" />
+      <workItem from="1751593793339" duration="86000" />
+      <workItem from="1755850814181" duration="633000" />
     </task>
     <task id="LOCAL-00001" summary="Initial">
       <option name="closed" value="true" />
